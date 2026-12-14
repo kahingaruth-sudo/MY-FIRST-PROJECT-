@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>ZAIDS Web Studio - Websites for Small Businesses</title>
+<style>
+*{margin:0;font-family:Arial} body{background:#0f0f0f;color:white}
+nav{display:flex;justify-content:space-between;padding:20px;background:black}
+.logo{color:yellow;font-weight:bold;font-size:22px}
+.hero{text-align:center;padding:70px 20px;background:linear-gradient(to right,#6a00ff,#ff6600)}
+.hero h1{font-size:45px} .hero p{margin:15px}
+.btn{background:yellow;color:black;padding:15px 30px;border:none;border-radius:10px;font-size:18px;cursor:pointer;font-weight:bold}
+.cards{display:flex;gap:20px;justify-content:center;flex-wrap:wrap;padding:30px}
+.card{background:#222;padding:25px;border-radius:15px;width:250px;text-align:center}
+.card h3{color:yellow;margin-bottom:10px} .price{font-size:28px;margin:10px}
+</style>
+</head>
+<body>
+
+<nav><div class="logo">ZAIDS WEB STUDIO 🔥</div><div>Home | Work | Prices</div></nav>
+
+<div class="hero">
+<h1>We Build Websites That Get You Orders</h1>
+<p>Menu • Prices • WhatsApp Order Button • In 3 Days</p>
+<br><button class="btn" onclick="order('Custom Website')">Order Your Website →</button>
+</div>
+
+<div class="cards">
+<div class="card"><h3>BASIC</h3><div class="price">$50</div><p>✓ 1 Page<br>✓ Menu + Prices<br>✓ WhatsApp Order Button<br>✓ Mobile Friendly</p><br><button class="btn" onclick="order('Basic - $50')">Choose Basic</button></div>
+
+<div class="card"><h3>STANDARD ⭐</h3><div class="price">$120</div><p>✓ 3 Pages<br>✓ Menu + Cart<br>✓ WhatsApp Orders<br>✓ Google Maps</p><br><button class="btn" onclick="order('Standard - $120')">Choose Standard</button></div>
+
+<div class="card"><h3>PREMIUM</h3><div class="price">$250</div><p>✓ Full Website<br>✓ Online Booking<br>✓ Reviews<br>✓ Logo + Design</p><br><button class="btn" onclick="order('Premium - $250')">Choose Premium</button></div>
+</div>
+
+<script>
+function order(plan){
+  let msg = "Hi ZAIDS! I want the " + plan + " website for my business.";
+  window.open("https://wa.me/961XXXXXXXXX?text=" + encodeURIComponent(msg));
+}
+</script>
+
+</body>
+</html>
