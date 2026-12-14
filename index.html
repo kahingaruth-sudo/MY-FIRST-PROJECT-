@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head><title>ZAIDS WEB STUDIO</title>
+<style>
+body{margin:0;font-family:Arial;background:#111;color:white;text-align:center}
+.hero{padding:60px 20px;background:linear-gradient(to right,#6a00ff,#ff6600)}
+.btn{background:yellow;color:black;padding:15px 30px;border:none;border-radius:10px;font-weight:bold;font-size:18px}
+.card{background:#222;padding:20px;margin:20px;border-radius:15px}
+</style>
+</head>
+<body>
+<div class="hero">
+<h1>We Build Websites That Get You Orders</h1>
+<p>Menu • Prices • WhatsApp Order Button • In 3 Days</p>
+<br><button class="btn" onclick="order('Custom Website')">Order Your Website</button>
+</div>
+<div class="card"><h2>BASIC - $50</h2><p>Menu + Prices + WhatsApp Button</p><br><button class="btn" onclick="order('Basic $50')">Choose Basic</button></div>
+<div class="card"><h2>STANDARD - $120</h2><p>3 Pages + Cart + Google Maps</p><br><button class="btn" onclick="order('Standard $120')">Choose Standard</button></div>
+<div class="card"><h2>PREMIUM - $250</h2><p>Full Website + Booking + Reviews</p><br><button class="btn" onclick="order('Premium $250')">Choose Premium</button></div>
+<script>
+function order(plan){
+window.open("https://wa.me/254736980539?text="+encodeURIComponent("Hi ZAIDS! I want "+plan));
+}
+</script>
+</body>
+</html>
