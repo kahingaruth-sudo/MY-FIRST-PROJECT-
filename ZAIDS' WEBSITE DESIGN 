@@ -35,7 +35,7 @@ nav{display:flex;justify-content:space-between;padding:20px;background:black}
 <script>
 function order(plan){
   let msg = "Hi ZAIDS! I want the " + plan + " website for my business.";
-  window.open("https://wa.me/961XXXXXXXXX?text=" + encodeURIComponent(msg));
+  window.open("https://wa.me/254736980539?text=" + encodeURIComponent(msg));
 }
 </script>
 
